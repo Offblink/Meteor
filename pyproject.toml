@@ -1,0 +1,13 @@
+[project]
+name = "meteor"
+version = "1.0.0"
+description = "Dodge meteors, collect stars — a small pygame arcade"
+requires-python = ">=3.9"
+dependencies = ["pygame>=2.6"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["meteor"]
